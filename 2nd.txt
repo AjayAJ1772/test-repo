@@ -2,3 +2,6 @@ This is another git file.
 Here we are applying some changes.
 indi is my contry
 im leaving in maharastra
+my dist name is satara
+my tal name is karad
+my village name is karve
