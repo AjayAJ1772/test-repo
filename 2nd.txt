@@ -1,0 +1,2 @@
+This is another git file.
+Here we are applying some changes.
